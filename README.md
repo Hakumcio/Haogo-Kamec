@@ -1,1 +1,2 @@
-# Haogo-Kamec
+# Haogo Kamec
+English card sorting game. Upload all files and folders to the GitHub repository root, enable Pages, and test the HTTPS URL. For Electron Builder, use icons/icon-512.png as the Windows icon and copy all six PNGs from windows-icons into build/appx. Set the correct Partner Center identity and publisher. Restrict build.files to main.js, package.json and icon.png (plus any actual runtime files) to avoid including extracted packages from other games. Build with npx electron-builder --win appx --x64 and inspect the resulting APPX assets before submission. Offline browser play requires a successful initial service worker installation.
